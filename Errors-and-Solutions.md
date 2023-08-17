@@ -1,5 +1,5 @@
-# Undefined symbols for architecture arm64: "___llvm_profile_runtime"
-## Issue
+### Undefined symbols for architecture arm64: "___llvm_profile_runtime"
+**Issue**
 ```
 inker command failed with exit code 1 (use -v to see invocation)
 
@@ -17,16 +17,17 @@ Undefined symbols for architecture arm64:
 ld: symbol(s) not found for architecture arm64
 clang: error: linker command failed with exit code 1 (use -v to see invocation)
 ```
-## Solution
+**Solution**
 To solve this problem, you may want to add `-fprofile-instr-generate` to Build Settings > Linking > Other Linker Flags.
 
 This flag is an option used for coverage output. With this setting in the environment, we succeeded in enabling the preview while enabling the coverage.
 > References: [https://stackoverflow.com/questions/58127940/undefined-symbols-llvm-profile-runtime](https://stackoverflow.com/questions/58127940/undefined-symbols-llvm-profile-runtime)
 
-# Can't ignore UserInterfaceState.xcuserstate
-## Issue: 
+### Can't ignore UserInterfaceState.xcuserstate
+**Issue**
 Using Git for project code management. The "UserInterfaceState.xcuserstate" is explicitly added, but Git it did not ignore it.
-## Solution:
+
+**Solution**
 * Git is probably already tracking the file.
 * Use this, replacing [project] and [username] with your info:
 ```
@@ -34,5 +35,7 @@ git rm --cached [project].xcodeproj/project.xcworkspace/xcuserdata/[username].xc
 git commit -m "Removed file that shouldn't be tracked"
 ```
 * Commit the code changed
+> References: [https://stackoverflow.com/questions/6564257/cant-ignore-userinterfacestate-xcuserstate](https://stackoverflow.com/questions/6564257/cant-ignore-userinterfacestate-xcuserstate))
+
 
 

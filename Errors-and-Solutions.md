@@ -39,5 +39,13 @@ git commit -m "Removed file that shouldn't be tracked"
 * Commit the code changed
 > References: [https://stackoverflow.com/questions/6564257/cant-ignore-userinterfacestate-xcuserstate](https://stackoverflow.com/questions/6564257/cant-ignore-userinterfacestate-xcuserstate))
 
+***
+### Check CocoaPods Dependencies
+**Solution**
+
+1. Run pod `deintegrate` in your project's directory to remove all Cocoapods-related configurations.
+2. Delete the `Podfile.lock` file.
+3. Run `pod install` to install the dependencies again.
+
 
 

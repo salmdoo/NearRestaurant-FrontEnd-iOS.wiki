@@ -22,3 +22,17 @@ To solve this problem, you may want to add `-fprofile-instr-generate` to Build S
 
 This flag is an option used for coverage output. With this setting in the environment, we succeeded in enabling the preview while enabling the coverage.
 > References: [https://stackoverflow.com/questions/58127940/undefined-symbols-llvm-profile-runtime](https://stackoverflow.com/questions/58127940/undefined-symbols-llvm-profile-runtime)
+
+# Can't ignore UserInterfaceState.xcuserstate
+## Issue: 
+Using Git for project code management. The "UserInterfaceState.xcuserstate" is explicitly added, but Git it did not ignore it.
+## Solution:
+* Git is probably already tracking the file.
+* Use this, replacing [project] and [username] with your info:
+```
+git rm --cached [project].xcodeproj/project.xcworkspace/xcuserdata/[username].xcuserdatad/UserInterfaceState.xcuserstate
+git commit -m "Removed file that shouldn't be tracked"
+```
+* Commit the code changed
+
+

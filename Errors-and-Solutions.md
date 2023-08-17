@@ -23,6 +23,8 @@ To solve this problem, you may want to add `-fprofile-instr-generate` to Build S
 This flag is an option used for coverage output. With this setting in the environment, we succeeded in enabling the preview while enabling the coverage.
 > References: [https://stackoverflow.com/questions/58127940/undefined-symbols-llvm-profile-runtime](https://stackoverflow.com/questions/58127940/undefined-symbols-llvm-profile-runtime)
 
+***
+
 ### Can't ignore UserInterfaceState.xcuserstate
 **Issue**
 Using Git for project code management. The "UserInterfaceState.xcuserstate" is explicitly added, but Git it did not ignore it.

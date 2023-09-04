@@ -47,5 +47,14 @@ git commit -m "Removed file that shouldn't be tracked"
 2. Delete the `Podfile.lock` file.
 3. Run `pod install` to install the dependencies again.
 
+### Undefined symbols for architecture arm64: "NoBuildableEntriesError: Active scheme does not build this file"
+**Issue**
+NoBuildableEntriesError: Active scheme does not build this file
+
+Select a scheme that builds a target which contains the current file, or add this file to a target that is built by the current scheme.
+
+### Undefined symbols for architecture arm64: "NoActiveSchemeError: No selected scheme Select a scheme from the scheme picker in the toolbar"
+**Issue**
+NoActiveSchemeError: No selected scheme Select a scheme from the scheme picker in the toolbar
 
 

@@ -57,4 +57,20 @@ Select a scheme that builds a target which contains the current file, or add thi
 **Issue**
 NoActiveSchemeError: No selected scheme Select a scheme from the scheme picker in the toolbar
 
+### In Preview class: Instance member 'mapRegion' cannot be used on type 'MapScreen_Previews
+**Root cause:**
+In SwiftUI, static previews are meant to create instances of the view for preview purposes, and you cannot access instance properties within the static context
+
+**Solution**
+```
+struct MapScreen_Previews: PreviewProvider {
+    static let mapRegion = MKCoordinateRegion(center: CLLocationCoordinate2D(latitude: 51.5, longitude: -0.12), span: MKCoordinateSpan(latitudeDelta: 0.2, longitudeDelta: 0.2))
+    
+    static var previews: some View {
+        MapScreen(longitude: 51.5, latitude: -0.12, name: "London", mapRegion: mapRegion)
+    }
+}
+
+```
+
 

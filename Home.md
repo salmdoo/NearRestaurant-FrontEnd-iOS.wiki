@@ -2,7 +2,7 @@
 
 The application allows the users to review restaurants near to their location such as the rating, services, foods… It also allows users to review their favorite choices, and the best recommendations, make a reservation, and book a dish of a restaurant in a convenient way.
 
-#### Main feature
+#### Main features
 1. Search and review restaurant information
 1. Set favorite for restaurant and dish
 1. Reserve at a favorite restaurant

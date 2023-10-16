@@ -1,6 +1,6 @@
-# Restaurant Near Me
+# Restaurant Near To Me
 
-The application allows the users to review restaurants near to their location such as the rating, services, foods… It also allows users to review their favorite choices, and the best recommendations, make a reservation, and book a dish of a restaurant in a convenient way.
+The application allows the users to review restaurants near their location such as the rating, services, foods… It also allows users to review their favorite choices, and the best recommendations, make a reservation, and book a dish of a restaurant in a convenient way.
 
 #### Main features
 1. Search and review restaurant information
@@ -11,8 +11,7 @@ The application allows the users to review restaurants near to their location su
 
 #### Screenshots
 
-https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/578e6cc7-332c-4823-b8ad-815b63f8448e
-
+![ScreenFlow](https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/fc4b9e18-5c0d-4ab6-a818-92a1134fb7af)
 
 #### Technologies applied
 * Language: Swift

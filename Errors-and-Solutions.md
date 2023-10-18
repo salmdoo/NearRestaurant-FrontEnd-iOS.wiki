@@ -81,9 +81,15 @@ struct MapScreen_Previews: PreviewProvider {
 It is because there are more than one file which have the same name as RestaurantListViewModel
 
 **Solution**
+Step 1. Remove the duplicated files
 1. Choose the Project name
 2. Choose the target ( here it is NearRestaurant)
-3. Search RestaurantListViewModel, it should have 2 or more files named RestaurantListViewModel
+3. In **Build Phases**, search RestaurantListViewModel, it should have 2 or more files named RestaurantListViewModel
 4. Only keep a file and delete the rest one
-5. The issues should be fixed
-<img width="1120" alt="Screenshot 2023-10-18 at 6 49 35 AM" src="https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/94dbf6d0-cc46-44bd-8d12-d694739d8091">
+<img width="1120" alt="Screenshot 2023-10-18 at 6 49 35 AM" src="https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/a71bf0a4-5e14-4aaa-aaee-6c58c07903ca">
+
+Step 2. Add the new files to **Compile Sources**
+1. Click + in Compile Sources section
+2. Add the new file to the target
+3. Build and run, the issue should be fixed
+

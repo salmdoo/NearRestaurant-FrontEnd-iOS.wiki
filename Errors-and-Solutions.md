@@ -74,7 +74,9 @@ struct MapScreen_Previews: PreviewProvider {
 ```
 
 ### When building the project, it has an error message. It is "Target 'NearRestaurant' (project 'NearRestaurant') has Swift tasks not blocking downstream targets."
-** Multiple commands produce '...NearRestaurant.build/Objects-normal/arm64/RestaurantListViewModel.stringsdata'**
+
+**Multiple commands produce '...NearRestaurant.build/Objects-normal/arm64/RestaurantListViewModel.stringsdata'**
+
 **Issue**
 It is because there are more than one file which have the same name as RestaurantListViewModel
 

@@ -10,8 +10,15 @@ The application allows the users to review restaurants near their location such 
 1. View the restaurant location on the map
 
 #### Screenshots
+![NearRestaurant-Page-3 drawio](https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/6f836921-5c2f-416e-9517-731f4e88a401)
 
-![ScreenFlow](https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/fc4b9e18-5c0d-4ab6-a818-92a1134fb7af)
+
+#### Application Structure
+
+
+#### Test Coverage
+![Screenshot 2023-10-24 at 7 22 07 AM](https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/240e6971-ff0a-4ae1-a26a-7645309c7820)
+
 
 #### Technologies applied
 * Language: Swift

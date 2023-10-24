@@ -12,6 +12,8 @@ The application allows the users to review restaurants near their location such 
 #### Screenshots
 ![NearRestaurant-Page-3 drawio](https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/6f836921-5c2f-416e-9517-731f4e88a401)
 
+#### Architecture pattern - MVVM 
+![NearRestaurant-Design system drawio](https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/d15b81b0-7027-46c7-9c50-4792d497c988)
 
 #### Test Coverage
 ![Screenshot 2023-10-24 at 7 22 07 AM](https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/240e6971-ff0a-4ae1-a26a-7645309c7820)

@@ -10,7 +10,15 @@ The application allows the users to review restaurants near their location such 
 1. View the restaurant location on the map
 
 #### Screenshots
-![NearRestaurant-Page-3 drawio](https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/6f836921-5c2f-416e-9517-731f4e88a401)
+| | | | |
+|----------|----------|----------|----------|
+| <kbd>![Simulator Screenshot - iPhone 14 Pro - 2023-11-17 at 06 21 01](https://github.com/salmdoo/NearRestaurant-FrontEnd-iOS/assets/118146780/1c4c2164-f85f-44f2-b500-71703145a295)</kbd> |<kbd>![Simulator Screenshot - iPhone 14 Pro - 2023-11-17 at 06 24 47](https://github.com/salmdoo/NearRestaurant-FrontEnd-iOS/assets/118146780/bf5cdd81-d844-4fa4-b3b5-57e2852a638e)</kbd>  | <kbd>![Simulator Screenshot - iPhone 14 Pro - 2023-11-17 at 06 24 27](https://github.com/salmdoo/NearRestaurant-FrontEnd-iOS/assets/118146780/3565b408-cb33-4801-aca0-c51fba1959fe)</kbd> | <kbd>![Simulator Screenshot - iPhone 14 Pro - 2023-11-17 at 06 49 33](https://github.com/salmdoo/NearRestaurant-FrontEnd-iOS/assets/118146780/fc6b5be0-bc7b-41a8-8ad2-be78d394cda9)</kbd> |
+
+
+
+
+
+
 
 #### Architecture pattern - MVVM 
 ![NearRestaurant-Design system drawio](https://github.com/phuongtdo93/NearRestaurant-FrontEnd/assets/118146780/d15b81b0-7027-46c7-9c50-4792d497c988)
